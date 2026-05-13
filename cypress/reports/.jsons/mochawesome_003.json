@@ -1,0 +1,130 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 2,
+    "passes": 1,
+    "pending": 1,
+    "failures": 0,
+    "start": "2026-05-12T12:49:31.546Z",
+    "end": "2026-05-12T12:49:35.098Z",
+    "duration": 3552,
+    "testsRegistered": 2,
+    "passPercent": 100,
+    "pendingPercent": 50,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "dd10d102-582e-4a38-be38-dd65accd8509",
+      "title": "",
+      "fullFile": "cypress\\e2e\\Jpetstore\\login.cy.js",
+      "file": "cypress\\e2e\\Jpetstore\\login.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "77b49dab-1902-46f8-8418-c2163a1efb23",
+          "title": "logintest",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "validlogin",
+              "fullTitle": "logintest validlogin",
+              "timedOut": null,
+              "duration": 2094,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "//cy.visit('https://petstore.octoperf.com/actions/Catalog.action')//pagevisit \n//sign in\ncy.xpath('/html/body/div[1]/div[2]/div/a[2]').click();\ncy.xpath('/html/body/div[2]/div/form/p[2]/input[1]').clear().type('suraj');\ncy.xpath('/html/body/div[2]/div/form/p[2]/input[2]').clear().type('admin123');\ncy.xpath('/html/body/div[2]/div/form/input').click();",
+              "err": {},
+              "uuid": "9c326c89-c1f9-461a-a7fa-4d5a5b075ca0",
+              "parentUUID": "77b49dab-1902-46f8-8418-c2163a1efb23",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "registration_success",
+              "fullTitle": "logintest registration_success",
+              "timedOut": null,
+              "duration": 0,
+              "state": "pending",
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": true,
+              "context": null,
+              "code": "cy.xpath(\"/html/body/div[2]/div/a\").click();\ncy.xpath('selector.username').clear().type(username);\ncy.xpath('selector.lastname').clear().type('shrestha');\ncy.xpath('selector.email').clear().type(email);\ncy.xpath('selector.phoneno').clear().type('9841627345');\ncy.xpath('selector.city').clear().type('Kathmandu');\ncy.xpath('selector.address').type('kathmandu');\ncy.xpath('selector.state').clear().type('bagmati');\ncy.xpath('selector.zip').clear().type('44600');\ncy.xpath('selector.country').clear().type('Nepal');",
+              "err": {},
+              "uuid": "82d60936-f7ea-4ac8-a2e7-84a724212731",
+              "parentUUID": "77b49dab-1902-46f8-8418-c2163a1efb23",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "9c326c89-c1f9-461a-a7fa-4d5a5b075ca0"
+          ],
+          "failures": [],
+          "pending": [
+            "82d60936-f7ea-4ac8-a2e7-84a724212731"
+          ],
+          "skipped": [],
+          "duration": 2094,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "charts": true,
+        "reportPageTitle": "Cypress Test Report",
+        "embeddedScreenshots": true,
+        "inlineAssets": true,
+        "saveAllAttempts": false,
+        "html": false,
+        "json": true,
+        "reportDir": "cypress\\reports\\.jsons",
+        "overwrite": false
+      },
+      "version": "6.3.2"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+# Node modules
+node_modules/
+
+# Cypress videos
+cypress/videos/
+
+# Cypress screenshots
+cypress/screenshots/
+
+# Cypress downloads
+cypress/downloads/
+
+# Environment files
+.env
+.env.*
+
+# # Logs
+# logs
+# *.log
+# npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# # IDE files
+# .vscode/
+# .idea/
+
+# Cypress cache
+.cache/

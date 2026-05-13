@@ -1,0 +1,114 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 0,
+    "pending": 0,
+    "failures": 1,
+    "start": "2026-05-12T12:49:18.488Z",
+    "end": "2026-05-12T12:49:29.959Z",
+    "duration": 11471,
+    "testsRegistered": 1,
+    "passPercent": 0,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "98231b8b-e991-45d7-9343-bb1b93302808",
+      "title": "",
+      "fullFile": "cypress\\e2e\\Jpetstore\\invalid_registration.cy.js",
+      "file": "cypress\\e2e\\Jpetstore\\invalid_registration.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "c4bed9a0-9025-4c00-b462-b568ad20dc5e",
+          "title": "valid User Registration",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "valid registraton",
+              "fullTitle": "valid User Registration valid registraton",
+              "timedOut": null,
+              "duration": 10063,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "//cy.visit('https://petstore.octoperf.com/actions/Catalog.action');//pagevisit\ncy.xpath(\"/html/body/div[1]/div[2]/div/a[2]\").click(); //signinbtn\ncy.xpath(\"/html/body/div[2]/div/a\").click(); //registerbtn\n// test for invalid registration\ncy.xpath('/html/body/div[2]/div/form/table[1]/tbody/tr[1]/td[2]/input').type(username); //userid\ncy.xpath('/html/body/div[2]/div/form/table[1]/tbody/tr[2]/td[2]/input').clear().type('qq'); //password\ncy.xpath('/html/body/div[2]/div/form/table[1]/tbody/tr[3]/td[2]/input').clear().type('3333'); //repeatpassword\ncy.xpath('/html/body/div[2]/div/form/table[2]/tbody/tr[1]/td[2]/input').clear().type('qwer'); //firstname\ncy.xpath('/html/body/div[2]/div/form/table[2]/tbody/tr[2]/td[2]/input').clear().type('rtyhh'); //lastname\ncy.xpath('/html/body/div[2]/div/form/table[2]/tbody/tr[3]/td[2]/input').clear().type('rt@gmailcom'); //email\ncy.xpath('/html/body/div[2]/div/form/table[2]/tbody/tr[4]/td[2]/input').clear().type('48755'); //phone\ncy.xpath('/html/body/div[2]/div/form/table[2]/tbody/tr[5]/td[2]/input').clear().type('000'); //address1\ncy.xpath('/html/body/div[2]/div/form/table[2]/tbody/tr[6]/td[2]/input').clear().type('000'); //address2\ncy.xpath('/html/body/div[2]/div/form/table[2]/tbody/tr[7]/td[2]/input').clear().type('hhhhh'); //cityname\ncy.xpath('/html/body/div[2]/div/form/table[2]/tbody/tr[8]/td[2]/input').clear().type('hhhh'); //statename\ncy.xpath('/html/body/div[2]/div/form/table[2]/tbody/tr[9]/td[2]/input').clear().type('555'); //zipcode\ncy.xpath('/html/body/div[2]/div/form/table[2]/tbody/tr[10]/td[2]/input').clear().type('uuu'); //countryname\n//profileinformation\ncy.get('[name=\"account.languagePreference\"]').select('english');\ncy.get('[name=\"account.favouriteCategoryId\"]').select('FISH');\ncy.xpath('/html/body/div[2]/div/form/table[3]/tbody/tr[3]/td[2]/input').check();\ncy.xpath('/html/body/div[2]/div/form/table[3]/tbody/tr[4]/td[2]/input').check();\n//submit the form\ncy.xpath('/html/body/div[2]/div/form/input').click(); //saveinformation\n// verify failure message\ncy.contains('Registration error').should('be.visible');",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: Expected to find content: 'Registration error' but never did.",
+                "estack": "AssertionError: Timed out retrying after 4000ms: Expected to find content: 'Registration error' but never did.\n    at Context.eval (webpack://automation-cypress/./cypress/e2e/Jpetstore/invalid_registration.cy.js:47:36)",
+                "diff": null
+              },
+              "uuid": "c4b960ee-354c-4888-9c3b-a8a9d9b34566",
+              "parentUUID": "c4bed9a0-9025-4c00-b462-b568ad20dc5e",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "c4b960ee-354c-4888-9c3b-a8a9d9b34566"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 10063,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "charts": true,
+        "reportPageTitle": "Cypress Test Report",
+        "embeddedScreenshots": true,
+        "inlineAssets": true,
+        "saveAllAttempts": false,
+        "html": false,
+        "json": true,
+        "reportDir": "cypress\\reports\\.jsons",
+        "overwrite": false
+      },
+      "version": "6.3.2"
+    }
+  }
+}

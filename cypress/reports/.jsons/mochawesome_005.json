@@ -1,0 +1,110 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 1,
+    "pending": 0,
+    "failures": 0,
+    "start": "2026-05-12T12:49:45.665Z",
+    "end": "2026-05-12T12:50:06.585Z",
+    "duration": 20920,
+    "testsRegistered": 1,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "6258dc7a-109b-4fe9-93d1-1403c21f2059",
+      "title": "",
+      "fullFile": "cypress\\e2e\\Jpetstore\\Item_add_remove\\fish.cy.js",
+      "file": "cypress\\e2e\\Jpetstore\\Item_add_remove\\fish.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "2d62898f-91ef-4bfa-8d5f-bfd6fd17369c",
+          "title": "add to cart test",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "product,fish,add to cart",
+              "fullTitle": "add to cart test product,fish,add to cart",
+              "timedOut": null,
+              "duration": 19448,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "//cy.visit('https://petstore.octoperf.com/actions/Catalog.action')\ncy.xpath('/html/body/div[1]/div[4]/a[1]/img').click();\ncy.xpath('/html/body/div[1]/div[4]/a[1]/img').click(); //selectfish\n//select productID Angelfish\ncy.xpath('/html/body/div[2]/div[2]/table/tbody/tr[2]/td[1]/a').click();\n//clickitemfish-largeangelfish\ncy.xpath('/html/body/div[2]/div[2]/table/tbody/tr[2]/td[1]/a').click();\n//Add_to_Cart\ncy.xpath('/html/body/div[2]/div[2]/table/tbody/tr[7]/td/a').click();\n//enterfishqty\ncy.xpath('/html/body/div[2]/div[2]/div[1]/form/table/tbody/tr[2]/td[5]/input').clear().type(5);\n//gotoFishpage\ncy.xpath('/html/body/div[1]/div[4]/a[1]/img').click();\n//select angel fish\ncy.xpath('/html/body/div[2]/div[2]/table/tbody/tr[2]/td[1]/a').click();\n//selectsmallangelfish\ncy.xpath('/html/body/div[2]/div[2]/table/tbody/tr[3]/td[1]/a').click();\n//addtocart\ncy.xpath('/html/body/div[2]/div[2]/table/tbody/tr[7]/td/a').click();\n//add fish qty\ncy.xpath('/html/body/div[2]/div[2]/div[1]/form/table/tbody/tr[3]/td[5]/input').clear().type(4);\n//gotoFishpage\ncy.xpath('/html/body/div[1]/div[4]/a[1]/img').click();\n//tigersharkfish\ncy.xpath('/html/body/div[2]/div[2]/table/tbody/tr[3]/td[1]/a').click();\n//select product under tigersharkfish-ttothless\ncy.xpath('/html/body/div[2]/div[2]/table/tbody/tr[2]/td[1]/a').click();\n//addto cart toothless tigershark\ncy.xpath('/html/body/div[2]/div[2]/table/tbody/tr[7]/td/a').click();\n//entery tigershark qty\ncy.xpath('/html/body/div[2]/div[2]/div[1]/form/table/tbody/tr[2]/td[5]/input').clear().type(6);\n//gotoFishpage\ncy.xpath('/html/body/div[1]/div[4]/a[1]/img').click();\n//selectfish-KOI\ncy.xpath('/html/body/div[2]/div[2]/table/tbody/tr[4]/td[1]/a').click();\n//select - KOI Fish type-spotted-koi\ncy.xpath('/html/body/div[2]/div[2]/table/tbody/tr[2]/td[1]/a').click();\n//add to cart to spotted-koi\ncy.xpath('/html/body/div[2]/div[2]/table/tbody/tr[7]/td/a').click();\n//entery spotted koi fish in qty\ncy.xpath('/html/body/div[2]/div[2]/div[1]/form/table/tbody/tr[3]/td[5]/input').clear().type(2);\n//gotoFishpage\ncy.xpath('/html/body/div[1]/div[4]/a[1]/img').click();\n//selectfish-KOI\ncy.xpath('/html/body/div[2]/div[2]/table/tbody/tr[4]/td[1]/a').click();\n//select- spotteless koi fish type\ncy.xpath('/html/body/div[2]/div[2]/table/tbody/tr[3]/td[1]/a').click();\n//add to cart spotless koi fish\ncy.xpath('/html/body/div[2]/div[2]/table/tbody/tr[7]/td/a').click();\n//entry spotless fish qty\ncy.xpath('/html/body/div[2]/div[2]/div[1]/form/table/tbody/tr[4]/td[5]/input').clear().type(4);\n//gotoFishpage\ncy.xpath('/html/body/div[1]/div[4]/a[1]/img').click();\n//select goldfish\ncy.xpath('/html/body/div[2]/div[2]/table/tbody/tr[5]/td[1]/a').click();\n//select adult male goldfish\ncy.xpath('/html/body/div[2]/div[2]/table/tbody/tr[2]/td[1]/a').click();\n//add to cart to adult male godlfish\ncy.xpath('/html/body/div[2]/div[2]/table/tbody/tr[7]/td/a').click();\n//entry adult male glodfish qty\ncy.xpath('/html/body/div[2]/div[2]/div[1]/form/table/tbody/tr[5]/td[5]/input').clear().type(5);\n//gotoFishpage\ncy.xpath('/html/body/div[1]/div[4]/a[1]/img').click();\n//select goldfish\ncy.xpath('/html/body/div[2]/div[2]/table/tbody/tr[5]/td[1]/a').click();\n//select adult female goldfish\ncy.xpath('/html/body/div[2]/div[2]/table/tbody/tr[3]/td[1]/a').click();\n//add to cart to adult female goldfish\ncy.xpath('/html/body/div[2]/div[2]/table/tbody/tr[7]/td/a').click();\n//add adult female goldfish qty\ncy.xpath('/html/body/div[2]/div[2]/div[1]/form/table/tbody/tr[6]/td[5]/input').clear().type(9);\n//removefromcart\n// it('removefromcart',()=>{\n//     cy.xpath('/html/body/div[1]/div[2]/div/a[1]/img').click()\n//     cy.xpath('/html/body/div[2]/div[2]/div[1]/form/table/tbody/tr[2]/td[8]/a').click()\n// })\n//productname visible\n//cy.contains('Large Angelfish',).should('be.visible')\n//verifycart\n//cy.contains('Shopping Cart').should('be.visible')\n//entryqty\n//",
+              "err": {},
+              "uuid": "32bd797b-2ee8-4e68-9431-ef71e12b1950",
+              "parentUUID": "2d62898f-91ef-4bfa-8d5f-bfd6fd17369c",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "32bd797b-2ee8-4e68-9431-ef71e12b1950"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 19448,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "charts": true,
+        "reportPageTitle": "Cypress Test Report",
+        "embeddedScreenshots": true,
+        "inlineAssets": true,
+        "saveAllAttempts": false,
+        "html": false,
+        "json": true,
+        "reportDir": "cypress\\reports\\.jsons",
+        "overwrite": false
+      },
+      "version": "6.3.2"
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 1,
+    "pending": 0,
+    "failures": 0,
+    "start": "2026-05-12T12:50:07.829Z",
+    "end": "2026-05-12T12:50:20.055Z",
+    "duration": 12226,
+    "testsRegistered": 1,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "3ccad33d-8233-44d1-a129-481572c60793",
+      "title": "",
+      "fullFile": "cypress\\e2e\\Jpetstore\\Item_add_remove\\fishremove.cy.js",
+      "file": "cypress\\e2e\\Jpetstore\\Item_add_remove\\fishremove.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "6f886598-afec-499b-85e3-a29470b6fc4e",
+          "title": "remove from cart",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "remove from Cart fishitem",
+              "fullTitle": "remove from cart remove from Cart fishitem",
+              "timedOut": null,
+              "duration": 10908,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "//clickto fish\ncy.xpath(_selector.selector.fish).click();\n//selectangelfish\ncy.xpath(_selector.selector.angelfish).click();\n//addtocart-largeangellfish\ncy.xpath(_selector.selector.largeanglefish).click();\n//addtocart-largeangelfish\ncy.xpath(_selector.selector.addcartlargeanglefish).click();\n//enteritem-largeangelfish\ncy.xpath(_selector.selector.addqtylargeanglefish).clear().type(5);\n//click to cart\ncy.xpath(_selector.selector.clicktocart).click();\n//remove item from cart-adult female goldfish\ncy.xpath(_selector.selector.addqtylargeanglefish).click();\n//clickonremove\ncy.xpath(_selector.selector.removelargeanglefish).click();\n//click to cart\ncy.xpath(_selector.selector.clicktocart).click();\n//   //remove item from cart - adult male goldfish\n//   cy.xpath(selector.adultmalegoldfish).click()\n//   //spotless koi remove from cart\n//   cy.xpath(selector.spotlesskoi).click()\n//   //spotted koi remove from cart\n//   cy.xpath(selector.spottedkoi).click()\n//cy.contains('cart is empty').should('be.visible')",
+              "err": {},
+              "uuid": "fc406c6e-db8a-40c7-8503-8a611e8999bd",
+              "parentUUID": "6f886598-afec-499b-85e3-a29470b6fc4e",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "fc406c6e-db8a-40c7-8503-8a611e8999bd"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 10908,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "charts": true,
+        "reportPageTitle": "Cypress Test Report",
+        "embeddedScreenshots": true,
+        "inlineAssets": true,
+        "saveAllAttempts": false,
+        "html": false,
+        "json": true,
+        "reportDir": "cypress\\reports\\.jsons",
+        "overwrite": false
+      },
+      "version": "6.3.2"
+    }
+  }
+}
