@@ -12,7 +12,7 @@ cypress/downloads/
 
 # Environment files
 .env
-.env.*
+# .env.*
 
 # # Logs
 # logs
