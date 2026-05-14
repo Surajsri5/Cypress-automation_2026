@@ -23,9 +23,9 @@ cypress/downloads/
 .DS_Store
 Thumbs.db
 
-# # IDE files
-# .vscode/
-# .idea/
+# IDE files
+.vscode
+.idea/
 
 # Cypress cache
 .cache/

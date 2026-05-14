@@ -6,6 +6,11 @@ describe('remove from cart',()=>{
         //      cy.login('Suraj_7467','admin123')
         // })
          //cy.visit('https://petstore.octoperf.com/actions/Catalog.action')
+         //---------------------------------
+         //why.env 
+         //# Put all environment/config values here.
+            //Helps avoid hardcoding values directly in test scripts.
+            //Easy to update later when project values change.
          const baseurl=Cypress.env("baseurl")//
          cy.log(baseurl);
   
@@ -14,7 +19,7 @@ describe('remove from cart',()=>{
         const username= Cypress.env("username")
         const password= Cypress.env("password")
         cy.login(username,password)
-        
+        //
   })
   afterEach(() => {
     cy.log('remove from cart Test completed')

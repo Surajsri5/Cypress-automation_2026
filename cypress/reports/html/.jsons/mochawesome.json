@@ -2,14 +2,14 @@
   "stats": {
     "suites": 1,
     "tests": 1,
-    "passes": 1,
+    "passes": 0,
     "pending": 0,
-    "failures": 0,
-    "start": "2026-05-12T12:50:07.829Z",
-    "end": "2026-05-12T12:50:20.055Z",
-    "duration": 12226,
+    "failures": 1,
+    "start": "2026-05-14T11:13:25.092Z",
+    "end": "2026-05-14T11:13:40.282Z",
+    "duration": 15190,
     "testsRegistered": 1,
-    "passPercent": 100,
+    "passPercent": 0,
     "pendingPercent": 0,
     "other": 0,
     "hasOther": false,
@@ -18,7 +18,7 @@
   },
   "results": [
     {
-      "uuid": "3ccad33d-8233-44d1-a129-481572c60793",
+      "uuid": "7db21fb0-3810-4dda-96c7-c6883ec186a5",
       "title": "",
       "fullFile": "cypress\\e2e\\Jpetstore\\Item_add_remove\\fishremove.cy.js",
       "file": "cypress\\e2e\\Jpetstore\\Item_add_remove\\fishremove.cy.js",
@@ -27,7 +27,7 @@
       "tests": [],
       "suites": [
         {
-          "uuid": "6f886598-afec-499b-85e3-a29470b6fc4e",
+          "uuid": "88f6bf4f-b6cb-4ec4-bf7e-7946d087a0a8",
           "title": "remove from cart",
           "fullFile": "",
           "file": "",
@@ -38,29 +38,33 @@
               "title": "remove from Cart fishitem",
               "fullTitle": "remove from cart remove from Cart fishitem",
               "timedOut": null,
-              "duration": 10908,
-              "state": "passed",
-              "speed": "slow",
-              "pass": true,
-              "fail": false,
+              "duration": 12979,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
               "pending": false,
               "context": null,
               "code": "//clickto fish\ncy.xpath(_selector.selector.fish).click();\n//selectangelfish\ncy.xpath(_selector.selector.angelfish).click();\n//addtocart-largeangellfish\ncy.xpath(_selector.selector.largeanglefish).click();\n//addtocart-largeangelfish\ncy.xpath(_selector.selector.addcartlargeanglefish).click();\n//enteritem-largeangelfish\ncy.xpath(_selector.selector.addqtylargeanglefish).clear().type(5);\n//click to cart\ncy.xpath(_selector.selector.clicktocart).click();\n//remove item from cart-adult female goldfish\ncy.xpath(_selector.selector.addqtylargeanglefish).click();\n//clickonremove\ncy.xpath(_selector.selector.removelargeanglefish).click();\n//click to cart\ncy.xpath(_selector.selector.clicktocart).click();\n//   //remove item from cart - adult male goldfish\n//   cy.xpath(selector.adultmalegoldfish).click()\n//   //spotless koi remove from cart\n//   cy.xpath(selector.spotlesskoi).click()\n//   //spotted koi remove from cart\n//   cy.xpath(selector.spottedkoi).click()\n//cy.contains('cart is empty').should('be.visible')",
-              "err": {},
-              "uuid": "fc406c6e-db8a-40c7-8503-8a611e8999bd",
-              "parentUUID": "6f886598-afec-499b-85e3-a29470b6fc4e",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `/html/body/div[2]/div[2]/div[1]/div/a[1]/img`, but never found it.",
+                "estack": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `/html/body/div[2]/div[2]/div[1]/div/a[1]/img`, but never found it.\n    at Context.eval (webpack://automation-cypress/./cypress/e2e/Jpetstore/Item_add_remove/fishremove.cy.js:27:3)",
+                "diff": null
+              },
+              "uuid": "19697c6b-fbc9-4b52-bd08-eb591639ec88",
+              "parentUUID": "88f6bf4f-b6cb-4ec4-bf7e-7946d087a0a8",
               "isHook": false,
               "skipped": false
             }
           ],
           "suites": [],
-          "passes": [
-            "fc406c6e-db8a-40c7-8503-8a611e8999bd"
+          "passes": [],
+          "failures": [
+            "19697c6b-fbc9-4b52-bd08-eb591639ec88"
           ],
-          "failures": [],
           "pending": [],
           "skipped": [],
-          "duration": 10908,
+          "duration": 12979,
           "root": false,
           "rootEmpty": false,
           "_timeout": 2000
@@ -99,10 +103,10 @@
         "embeddedScreenshots": true,
         "inlineAssets": true,
         "saveAllAttempts": false,
+        "overwrite": false,
         "html": false,
         "json": true,
-        "reportDir": "cypress\\reports\\.jsons",
-        "overwrite": false
+        "reportDir": "cypress\\reports\\html\\.jsons"
       },
       "version": "6.3.2"
     }
