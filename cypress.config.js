@@ -23,3 +23,6 @@ reporter: 'cypress-mochawesome-reporter',
     },
   },
 })
+
+
+this is cypressconfig
